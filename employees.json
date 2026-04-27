@@ -1,0 +1,8 @@
+[
+  { "phone": "15656944227", "name": "管理员", "gender": "未知", "perms": ["media","review","private","product","live","factory","wall","growth","settings"] },
+  { "phone": "13800138001", "name": "晴晴",   "gender": "女",   "perms": ["review","private","product","factory","growth","wall"] },
+  { "phone": "13800138002", "name": "小娜",   "gender": "女",   "perms": ["live","growth","wall"] },
+  { "phone": "13800138003", "name": "小芸",   "gender": "女",   "perms": ["review","private","product","factory","growth","wall"] },
+  { "phone": "13800138004", "name": "小雨",   "gender": "女",   "perms": ["growth","wall"] },
+  { "phone": "15656959886", "name": "测试",   "gender": "未知", "perms": [] }
+]
